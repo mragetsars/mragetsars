@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-13",
+  "updated_on": "2026-12-14",
   "user": {
     "login": "mragetsars",
     "bio": "Computer Engineering Student",
     "company": "University of Tehran",
     "location": "Tehran, Iran",
     "blog": "https://t.me/mragetsars_bot",
-    "followers": 33
+    "followers": 32
   },
   "repositories": [
     {
@@ -85,7 +85,7 @@
       "name": "F05-CA4",
       "description": "",
       "language": "",
-      "stars": 0,
+      "stars": 1,
       "fork": true,
       "archived": false,
       "pushed_at": "2026-11-24T18:23:45Z"
