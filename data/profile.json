@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-28",
+  "updated_on": "2026-12-29",
   "user": {
     "login": "mragetsars",
     "bio": "Computer Engineering Student",
@@ -151,6 +151,16 @@
       "pushed_at": "2026-12-20T19:33:42Z"
     },
     {
+      "id": 1515804839,
+      "name": "Mardas-Cloak",
+      "description": "Cross-platform VPN and proxy client built with TypeScript, Electron, and Kotlin, with personal profiles, subscriptions, and split tunneling.",
+      "language": "JavaScript",
+      "stars": 0,
+      "fork": false,
+      "archived": false,
+      "pushed_at": "2026-12-28T23:27:18Z"
+    },
+    {
       "id": 1237134350,
       "name": "Mardas-Folio",
       "description": "A Python-based Markdown-to-PDF publishing tool for Persian, English, and mixed RTL/LTR technical documents, with CLI, browser-based Studio, Book Mode, citations, cross-references, and Chromium rendering.",
@@ -158,7 +168,7 @@
       "stars": 3,
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-27T12:46:21Z"
+      "pushed_at": "2026-12-28T14:00:40Z"
     },
     {
       "id": 1127257252,
