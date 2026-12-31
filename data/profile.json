@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-12-30",
+  "updated_on": "2026-12-31",
   "user": {
     "login": "mragetsars",
     "bio": "Computer Engineering Student",
@@ -34,11 +34,11 @@
       "id": 1151711316,
       "name": "Automated-Logic-Synthesis",
       "description": "the Automated Synthesis and Technology Mapping of a Hash Generator System. This project was developed as the Fourth Assignment of the Computer-Aided Design of Digital Systems (CAD) course at the University of Tehran.",
-      "language": "",
+      "language": "Verilog",
       "stars": 0,
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-02-11T22:40:07Z"
+      "pushed_at": "2026-12-30T23:34:02Z"
     },
     {
       "id": 1277335094,
@@ -138,14 +138,14 @@
       "stars": 1,
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-02-21T17:21:59Z"
+      "pushed_at": "2026-12-31T00:01:51Z"
     },
     {
       "id": 1484884434,
       "name": "Lung-WSI-MIL-Research",
       "description": "Research code for TCGA-LUSC whole-slide tumor classification with attention-based multiple instance learning, an original-only baseline, and experimental branches for robustness and uncertainty.",
       "language": "Python",
-      "stars": 0,
+      "stars": 1,
       "fork": false,
       "archived": false,
       "pushed_at": "2026-12-20T19:33:42Z"
@@ -158,7 +158,7 @@
       "stars": 0,
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-28T23:27:18Z"
+      "pushed_at": "2026-12-30T21:21:24Z"
     },
     {
       "id": 1237134350,
@@ -168,7 +168,7 @@
       "stars": 3,
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-12-28T14:00:40Z"
+      "pushed_at": "2026-12-30T23:24:33Z"
     },
     {
       "id": 1127257252,
@@ -205,7 +205,7 @@
       "name": "NYC-Redfin-Price-Prediction-Pipeline",
       "description": "Python data science and MLOps pipeline for NYC Redfin price prediction with Selenium, SQLite, gradient-boosting ensembles, Docker, and Kubernetes. Final Project for Introduction to Data Science at the University of Tehran.",
       "language": "Python",
-      "stars": 1,
+      "stars": 0,
       "fork": false,
       "archived": false,
       "pushed_at": "2026-08-02T16:04:57Z"
@@ -353,12 +353,12 @@
     {
       "id": 1163426212,
       "name": "Timing-Algorithm-Implementation",
-      "description": "",
-      "language": "",
+      "description": "Scheduling arithmetic expressions and generating Verilog controllers and datapaths for the fifth assignment of the Computer-Aided Design of Digital Systems (CAD) course at the University of Tehran.",
+      "language": "Verilog",
       "stars": 0,
       "fork": false,
       "archived": false,
-      "pushed_at": "2026-02-21T16:07:04Z"
+      "pushed_at": "2026-12-30T23:34:50Z"
     },
     {
       "id": 1237592660,
