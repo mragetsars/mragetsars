@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2027-01-01",
+  "updated_on": "2027-01-02",
   "user": {
     "login": "mragetsars",
     "bio": "Computer Engineering Student",
@@ -145,7 +145,7 @@
       "name": "Lung-WSI-MIL-Research",
       "description": "Research code for TCGA-LUSC whole-slide tumor classification with attention-based multiple instance learning, an original-only baseline, and experimental branches for robustness and uncertainty.",
       "language": "Python",
-      "stars": 1,
+      "stars": 2,
       "fork": false,
       "archived": false,
       "pushed_at": "2026-12-20T19:33:42Z"
